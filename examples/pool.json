@@ -1,0 +1,12 @@
+{
+  "base": {"api": 1, "batch": 1, "reports": 1, "reserve": 3},
+  "budgets": [
+    {"id": "connections", "limit": 12, "weights": {"api": 1, "batch": 1, "reports": 1, "reserve": 1}}
+  ],
+  "changes": [
+    {"id": "A", "cost": 5, "delta": {"api": 3}},
+    {"id": "B", "cost": 2, "delta": {"batch": 3}},
+    {"id": "C", "cost": 2, "delta": {"reports": 3}},
+    {"id": "D", "cost": 4, "delta": {"reserve": -3}}
+  ]
+}

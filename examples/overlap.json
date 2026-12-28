@@ -1,0 +1,13 @@
+{
+  "base": {"a": 0, "b": 0, "c": 0, "d": 0},
+  "budgets": [
+    {"id": "ab", "limit": 1, "weights": {"a": 1, "b": 1}},
+    {"id": "bcd", "limit": 2, "weights": {"b": 1, "c": 1, "d": 1}}
+  ],
+  "changes": [
+    {"id": "A", "cost": 2, "delta": {"a": 1}},
+    {"id": "B", "cost": 3, "delta": {"b": 1}},
+    {"id": "C", "cost": 2, "delta": {"c": 1}},
+    {"id": "D", "cost": 2, "delta": {"d": 1}}
+  ]
+}

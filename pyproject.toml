@@ -1,0 +1,18 @@
+[project]
+authors = [{name = "Wangyu Sun", email = "sunwangyu25@mails.ucas.ac.cn"}]
+name = "mergebudget"
+version = "0.1.0"
+description = "Find minimal budget conflicts and exact rollback plans for concurrent changes"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+mergebudget = "mergebudget.__main__:main"
+
+[tool.setuptools]
+packages = ["mergebudget"]
+
+[project.urls]
+Repository = "https://github.com/yuezhihuafou/merge-budget"
